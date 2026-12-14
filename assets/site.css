@@ -164,7 +164,7 @@ footer .logo{font-weight:800;font-size:22px;color:var(--ink);letter-spacing:-.5p
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.ribbons path,.chip{animation:none}}
 .frame img{width:100%;height:auto}
-.say{position:absolute;left:62%;top:-4%;z-index:3;background:#fff;color:#0f1b2d;border-radius:20px 20px 20px 6px;padding:12px 16px;font-weight:600;font-size:clamp(13px,1.4vw,16px);box-shadow:0 18px 40px #0b3b7a40;white-space:nowrap;opacity:0;transform:translateY(8px) scale(.95);transition:.35s}
+.say{display:none!important;position:absolute;left:62%;top:-4%;z-index:3;background:#fff;color:#0f1b2d;border-radius:20px 20px 20px 6px;padding:12px 16px;font-weight:600;font-size:clamp(13px,1.4vw,16px);box-shadow:0 18px 40px #0b3b7a40;white-space:nowrap;opacity:0;transform:translateY(8px) scale(.95);transition:.35s}
 .say.on{opacity:1;transform:none}
 .say:after{content:"▍";color:#0071e3;animation:tp 1s infinite;margin-left:1px}
 .say.done:after{content:""}
